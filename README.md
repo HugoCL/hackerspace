@@ -9,7 +9,7 @@ Este arranque prepara Next.js, Convex y Clerk. Las funcionalidades de producto t
 ## Desarrollo local
 
 ```
-pnpm install    # Node 22.12+, pnpm 11.22.0
+pnpm install    # Node 22.12+, pnpm 12.26.0
 pnpm dev        # http://localhost:3000, sin cuentas de Convex ni Clerk
 pnpm lint
 pnpm typecheck

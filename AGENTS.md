@@ -8,7 +8,7 @@ The bootstrap runs on a fresh clone and includes 100+ skills in `.agents/skills/
 
 ## Stack and commands
 
-Next.js 16 (App Router, Turbopack), Convex, Clerk, Tailwind 4, [UI SDK](https://ui-sdk.dev) (`@ui-sdk/react` + `@ui-sdk/core`, beta), Vercel AI SDK with OpenRouter, Biome, TypeScript, and Vitest. pnpm 11.22.0 only, never npm for project deps. Node 22.12+.
+Next.js 16 (App Router, Turbopack), Convex, Clerk, Tailwind 4, [UI SDK](https://ui-sdk.dev) (`@ui-sdk/react` + `@ui-sdk/core`, beta), Vercel AI SDK with OpenRouter, Biome, TypeScript, and Vitest. pnpm 12.26.0 only, never npm for project deps. Node 22.12+.
 
 | Command | What it does |
 | --- | --- |
